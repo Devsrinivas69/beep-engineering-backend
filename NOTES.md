@@ -1,0 +1,9 @@
+- `min_years` selected the last number, excluding valid fresher-friendly ranges.
+- City aliases and duplicate keys were case-sensitive and did not normalize whitespace.
+- Duplicate URLs could retain tracking parameters and fragments.
+- Parse the first experience number; fresher/intern labels map to zero years.
+- Normalize city aliases consistently before filtering and deduplication.
+- Deduplicate case-insensitive company/title/city combinations; clean URL fallback keys.
+- Added `search()` with city, title substring, and fresher-only filters.
+- Added `GET /jobs`; results are sorted newest-first using the dataset's `posted_on`.
+- Kept the supplied tests and all 325 source records unchanged.
